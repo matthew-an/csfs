@@ -3,187 +3,101 @@ layout: page
 title: Privacy Policy
 lang: en
 permalink: /en/privacy-policy/
-description: Privacy policy for Cornerstone Insurance. How we collect, use, and protect your personal information in compliance with NZ Privacy Act 2020.
+description: Privacy Policy for Cornerstone Insurance Limited. What personal information we collect, why, who we share it with, and how to see or correct it under the Privacy Act 2020.
 ---
 
-**Effective Date: September 13, 2025**
+**Effective from 18 December 2026**
 
-## 1. Introduction
+This policy explains what personal information we collect, why we collect it, who we share it with and how you can see or correct it. It applies to our clients and to anyone who asks us for advice. We handle personal information in line with the Privacy Act 2020.
 
-Your privacy is important to us. Cornerstone Insurance is committed to protecting your personal information and respecting your privacy rights. This Privacy Policy explains how we collect, use, store, and protect your personal information in accordance with the New Zealand Privacy Act 2020 and other applicable laws.
+## 1. Who we are
 
-As a licensed Financial Service Provider (FSP), we are required to collect and process personal information to provide insurance services, assess risk, process applications, and manage claims. This policy outlines our practices regarding your personal information.
+"We", "us" and "our" means Cornerstone Insurance Limited, a licensed financial advice provider (FSPR number FSP1004360), and Min (Amy) Tao, the financial adviser who gives advice on its behalf.
 
-## 2. Information We Collect
+| | |
+|---|---|
+| Address | 80B Forrest Hill Road, Forrest Hill, Auckland 0620 |
+| Phone | 021 128 0727 |
+| Email | amy.tao@cornerstonefs.co.nz |
+| Website | www.cornerstonefs.co.nz |
 
-### 2.1 Personal Information
-We may collect the following types of personal information:
+## 2. Our Privacy Officer
 
-**Contact Information:**
-- Full name, address, phone numbers, email address
-- Date of birth, gender, occupation
-- Emergency contact details
+Our Privacy Officer is Min (Amy) Tao. Please contact her using the details above for any question or request about your personal information.
 
-**Financial Information:**
-- Income details, employment information
-- Bank account details for premium payments and claims
-- Credit history (where permitted by law)
-- Assets and liabilities information
+## 3. What we collect
 
-**Health and Medical Information:**
-- Medical history, current health conditions
-- Lifestyle information (smoking, drinking, exercise habits)
-- Medical examination results and reports
-- Mental health information where relevant to coverage
+We collect only the information we need to advise you and look after your insurance. Depending on the advice you ask for, this may include:
 
-**Insurance-Related Information:**
-- Previous insurance history and claims
-- Risk assessment information
-- Beneficiary details
-- Policy preferences and coverage needs
+- **Identity and contact details:** name, date of birth, gender, address, phone number and email address.
+- **Your circumstances:** occupation, income, debts, family situation and any insurance you already hold, so that we can work out what cover you need.
+- **Health and lifestyle information:** medical history, current health, smoking status and activities, which insurers need to assess an application.
+- **Policy information:** policy numbers, cover, premiums, payment status and claims, which we receive from insurers while your policy is in force.
+- **Information about other people:** such as your partner, children or beneficiaries, where they are covered or named on a policy.
 
-### 2.2 How We Collect Information
-We collect information through:
-- Application forms and questionnaires
-- Phone conversations and meetings
-- Medical examinations and reports from healthcare providers
-- Third-party sources (with your consent)
-- Our website and digital platforms
-- Claims processing and investigations
+## 4. How we collect it
 
-## 3. How We Use Your Information
+Most of the information comes directly from you: in meetings, by phone, by email or messaging app, and in the forms you complete. We may also collect information:
 
-We use your personal information for the following purposes:
+- from insurers, while you hold a policy we arranged or look after, so that we can answer your questions and help when your circumstances change;
+- with your permission, from other people such as your accountant, employer or previous adviser; and
+- when you contact us through our website.
 
-### 3.1 Insurance Services
-- Assessing your insurance needs and eligibility
-- Underwriting and risk assessment
-- Issuing and managing insurance policies
-- Processing premium payments
-- Handling claims and investigations
-- Providing ongoing customer service and support
+If you give us information about someone else, you confirm that they have agreed to it, and that you have told them they can ask to see or correct it.
 
-### 3.2 Legal and Regulatory Compliance
-- Meeting obligations under insurance and financial services legislation
-- Complying with anti-money laundering and counter-terrorism financing laws
-- Responding to regulatory inquiries and investigations
-- Maintaining required records and documentation
+## 5. Why we use it
 
-### 3.3 Business Operations
-- Improving our products and services
-- Conducting market research and analysis
-- Fraud prevention and detection
-- Risk management and actuarial analysis
+We use your personal information to:
 
-## 4. Information Sharing and Disclosure
+- understand your needs and recommend suitable cover;
+- prepare and submit insurance applications on your behalf;
+- look after your policies, including arranging changes, reviewing your cover and helping with claims;
+- keep records of our advice and of the commission we receive; and
+- meet our legal and regulatory obligations.
 
-### 4.1 Third-Party Sharing
-We may share your personal information with:
+We may also contact you by email, phone or text about reviewing your cover, or about other insurance that may suit you. You can ask us to stop at any time.
 
-**Insurance Partners:**
-- Insurance companies and underwriters for policy placement
-- Reinsurers for risk management purposes
-- Other insurance intermediaries involved in your coverage
+## 6. Information we collect for insurers
 
-**Professional Service Providers:**
-- Medical professionals for health assessments
-- Legal advisors for claims and disputes
-- Actuaries and risk assessment specialists
-- IT service providers and data processors
+When you apply for cover, much of what we collect, especially health information, is collected for the insurer so that it can assess your application. The insurer will use and share that information under its own privacy policy, which you can find on its website. While we receive ongoing commission on a policy, the insurer will tell us its premium from time to time.
 
-**Regulatory and Legal Requirements:**
-- Financial Markets Authority (FMA) and other regulators
-- Courts and tribunals when legally required
-- Law enforcement agencies for fraud investigation
-- Government agencies as required by law
+## 7. Who we share it with
 
-### 4.2 Overseas Disclosure
-Some of our service providers and insurance partners may be located overseas, including in Australia, United Kingdom, and other countries with adequate privacy protections. We ensure appropriate safeguards are in place for international transfers.
+We share your personal information only where it is needed for the purposes in section 5:
 
-## 5. Data Security and Protection
+- the insurers you apply to or hold policies with;
+- service providers that help us run our business, such as email, document storage, client management and e-signature services. They may use the information only to provide their services to us, and must keep it confidential;
+- people you ask us to deal with, such as your accountant or a family member acting for you; and
+- the Financial Markets Authority, the Privacy Commissioner, our dispute resolution scheme, compliance reviewers, courts and other bodies, where the law requires or allows it.
 
-We implement robust security measures to protect your personal information:
+We do not sell your personal information.
 
-- Secure data storage systems with encryption
-- Access controls and authentication procedures
-- Regular security audits and assessments
-- Staff training on privacy and data protection
-- Secure transmission of sensitive information
-- Business continuity and disaster recovery plans
+## 8. Where we store it
 
-## 6. Data Retention
+We keep client records in our client management system, which is hosted in Sydney, Australia. Our email and working files are held in Google Workspace, whose servers are located in several countries. These providers store the information on our behalf, and we choose providers that protect it to a standard comparable to New Zealand law.
 
-We retain your personal information for as long as necessary to:
-- Fulfill the purposes for which it was collected
-- Meet our legal and regulatory obligations
-- Manage ongoing insurance relationships
-- Handle potential claims and disputes
+If you choose to contact us through a messaging app such as WeChat, the information you send is also held by that app's provider.
 
-Generally, we retain:
-- Policy information for 7 years after policy termination
-- Claims information for 7 years after claim closure
-- Medical information as required by insurance regulations
-- Financial records as required by law
+## 9. How we protect it
 
-## 7. Your Privacy Rights
+Only people at Cornerstone who need your information to do their work can access it. Our online systems are protected by passwords and encrypted connections, the computers we use for work are password-protected, and we do not keep client files on paper.
 
-Under the New Zealand Privacy Act 2020, you have the right to:
+If a privacy breach is likely to cause you serious harm, we will tell you and the Privacy Commissioner as soon as we can.
 
-### 7.1 Access and Correction
-- Request access to your personal information
-- Request correction of inaccurate or incomplete information
-- Receive information about how your data is being used
+## 10. How long we keep it
 
-### 7.2 Other Rights
-- Request deletion of your information (subject to legal requirements)
-- Object to certain uses of your information
-- Request restriction of processing in certain circumstances
-- Lodge a complaint with the Privacy Commissioner
+We keep your information for at least seven years after our relationship with you ends, so that we can meet our record-keeping obligations and deal with any questions or complaints. After that, we delete it securely.
 
-## 8. Cookies and Website Information
+## 11. Seeing and correcting your information
 
-Our website uses cookies and similar technologies to:
-- Improve website functionality and user experience
-- Analyze website traffic and usage patterns
-- Provide personalized content and services
-- Enable social media integration
+You can ask to see the personal information we hold about you, and ask us to correct it if it is wrong. Please contact our Privacy Officer. We will respond within 20 working days and will not charge you. If we do not agree to make a correction, you can ask us to attach a statement of the correction you asked for.
 
-You can control cookie settings through your browser preferences.
+You do not have to give us any personal information. However, without it we may not be able to recommend suitable cover or arrange insurance for you.
 
-## 9. Marketing and Communications
+## 12. Complaints
 
-We may use your contact information to:
-- Send policy updates and important notices
-- Provide information about relevant insurance products
-- Conduct customer satisfaction surveys
-- Share educational content about insurance and financial planning
+If you are unhappy with how we have handled your personal information, please contact our Privacy Officer first. If we cannot resolve your complaint, you can contact the Office of the Privacy Commissioner at [www.privacy.org.nz](https://www.privacy.org.nz/) or on 0800 803 909.
 
-You can opt out of marketing communications at any time by contacting us or using unsubscribe links in our communications.
+## 13. Changes to this policy
 
-## 10. Changes to This Policy
-
-We may update this Privacy Policy from time to time to reflect changes in our practices, technology, or legal requirements. We will notify you of significant changes through our website or direct communication.
-
-## 11. Contact Information
-
-If you have questions about this Privacy Policy or wish to exercise your privacy rights, please contact us:
-
-**Cornerstone Insurance**
-- **Email:** amy.tao@cornerstonefs.co.nz
-- **Phone:** +64 211 280 727
-- **Address:** New Zealand
-
-For privacy complaints that cannot be resolved directly with us, you may contact the Office of the Privacy Commissioner:
-- **Website:** privacy.org.nz
-- **Phone:** 0800 803 909
-
-## 12. Complaints Process
-
-If you have concerns about how we handle your personal information:
-
-1. Contact us directly using the details above
-2. We will investigate your complaint within 20 working days
-3. If you're not satisfied with our response, you can contact the Privacy Commissioner
-4. You may also contact the Insurance & Financial Services Ombudsman for insurance-related privacy complaints
-
-This Privacy Policy demonstrates our commitment to protecting your personal information while providing you with excellent insurance services. We regularly review our practices to ensure we maintain the highest standards of privacy protection.
+We may update this policy from time to time. The current version is always on our website, and we will tell you if a change affects you in a significant way.

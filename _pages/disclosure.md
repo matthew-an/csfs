@@ -3,91 +3,114 @@ layout: page
 title_key: pages.disclosure.title
 lang: zh
 permalink: /disclosure/
+description: Cornerstone Insurance Limited 披露声明：持牌金融建议提供商（FSP1004360），在奥克兰提供个人风险保险建议。
 ---
 
-{% include translate.html key='pages.disclosure.intro' %}
+**自 2026 年 12 月 18 日起生效**
 
-## {% include translate.html key='pages.disclosure.details_title' %}
+*本页为英文版披露声明的中文译本，供您参考；如两者有出入，以[英文版](/en/disclosure/)为准。*
 
-{% include translate.html key='pages.disclosure.full_name' %}  
-{% include translate.html key='pages.disclosure.address' %}  
-{% include translate.html key='pages.disclosure.phone' %}  
-{% include translate.html key='pages.disclosure.email' %}  
-{% include translate.html key='pages.disclosure.fspr_number' %}  
+这份声明介绍我们是谁、能提供哪些建议、如何获得报酬，以及有投诉时该怎么做，方便您在接受建议之前决定是否委托我们。
 
-{% include translate.html key='pages.disclosure.provider_name' %}  
-{% include translate.html key='pages.disclosure.provider_trading' %}  
-{% include translate.html key='pages.disclosure.provider_fspr' %}  
-{% include translate.html key='pages.disclosure.provider_address' %}  
-{% include translate.html key='pages.disclosure.provider_phone' %}  
-{% include translate.html key='pages.disclosure.provider_email' %}  
+## 关于我们和我们的牌照
 
-{% include translate.html key='pages.disclosure.member_info' %}
+Cornerstone Insurance Limited 持有由新西兰金融市场管理局（FMA）颁发的金融建议提供商牌照。您的理财顾问 Min (Amy) Tao 代表 Cornerstone Insurance Limited 提供建议。
 
-### {% include translate.html key='pages.disclosure.licensing_title' %}
+| | |
+|---|---|
+| 金融建议提供商 | Cornerstone Insurance Limited |
+| FSPR 注册号 | FSP1004360 |
+| 牌照 | 完整金融建议提供商牌照（Class 1），FMA 于 2026 年 11 月 4 日颁发 |
+| 理财顾问 | Min (Amy) Tao，FSPR 注册号 FSP629629，持有新西兰金融服务证书（Level 5） |
+| 地址 | 80B Forrest Hill Road, Forrest Hill, Auckland 0620 |
+| 电话 | 021 128 0727 |
+| 邮箱 | amy.tao@cornerstonefs.co.nz |
+| 网站 | www.cornerstonefs.co.nz |
 
-{% include translate.html key='pages.disclosure.licensing_info' %}  
-{% include translate.html key='pages.disclosure.licensing_fspr' %}
+您可以在[金融服务提供商登记册（FSPR）](https://fsp-register.companiesoffice.govt.nz/)上查询我们的注册信息。
 
----
+## 建议的性质和范围
 
-## {% include translate.html key='pages.disclosure.advice_scope_title' %}
+我提供个人风险保险方面的建议，使用以下五家保险公司的产品。我不会比较市场上所有的保险公司，只比较这里列出的几家。
 
-{% include translate.html key='pages.disclosure.advice_scope_info' %}  
-{% include translate.html key='pages.disclosure.advice_scope_maintain' %}
+**合作的保险公司：** AIA、Asteron Life、Chubb Life、nib 和 Partners Life。
 
-### {% include translate.html key='pages.disclosure.insurers_title' %}
+**可以提供建议的险种：**
 
-{% include translate.html key='pages.disclosure.insurers_list' %}
+- 人寿保险
+- 重疾险（含癌症保险）
+- 完全永久残疾（TPD）保险
+- 收入保障和房贷还款保障
+- 医疗保险
+- 意外身故保险
+- 失业保险
+- 保费豁免
 
-### {% include translate.html key='pages.disclosure.products_title' %}
+**我的建议包括：** 了解您的保险需求，推荐适合您的保障，并协助您投保。保单生效后，您的情况有变化时，我可以帮您调整保障，也可以协助您理赔。
 
-{% include translate.html key='pages.disclosure.products_list' %}
+**我不提供以下建议：** 投资、KiwiSaver、房贷、财产险（如房屋、家财、汽车保险），以及法律或税务问题。法律或税务问题请咨询律师或会计师。
 
-### {% include translate.html key='pages.disclosure.other_services_title' %}
+## 费用
 
-{% include translate.html key='pages.disclosure.other_services_list' %}
+大多数情况下，您无需为我的建议付费，因为您投保后，保险公司会向我们支付佣金。
 
-{% include translate.html key='pages.disclosure.legal_advice' %}
+以下情况我可能会收取一次性费用：
 
----
+- 保险公司不向我们支付佣金；或
+- 您需要上述保险公司以外产品的建议。
 
-## {% include translate.html key='pages.disclosure.fees_title' %}
+如需收费，我会事先告诉您金额和计算方式，并在开始工作前与您书面确认。除此之外，您无需向我们支付任何其他费用。
 
-{% include translate.html key='pages.disclosure.fees_intro' %}
+## 利益冲突、佣金和激励
 
-### {% include translate.html key='pages.disclosure.oneoff_fees_title' %}
+您投保或增加保额时，保险公司会向 Cornerstone Insurance Limited 支付佣金。这是我们的主要收入来源；由于不同保险公司、不同产品的佣金不一样，这就构成了利益冲突。
 
-{% include translate.html key='pages.disclosure.oneoff_fees_info' %}
+佣金通常分两部分：保单生效时的首期佣金，以及保单有效期间每年的续期佣金。两者都按您保费的一定比例计算，比例因保险公司和险种而异。
 
-### {% include translate.html key='pages.disclosure.commissions_title' %}
+在您投保之前，我会告诉您我推荐的保单预计会给我们带来多少佣金。
 
-{% include translate.html key='pages.disclosure.commissions_info' %}
+保险公司有时也会向我们提供非现金福利，例如礼品、活动门票或培训。我们会把这些记录在登记表中，任何可能影响建议的福利我们都会谢绝。
 
-{% include translate.html key='pages.disclosure.commission_table' %}
+**我们如何管理这些利益冲突：**
 
----
+- 我遵循规范的建议流程，根据您的需求、而不是佣金高低来推荐保障。
+- 我会在合作的保险公司之间比较保障内容和价格，并向您解释为什么推荐某一份保单。
+- 如果我建议您更换现有保单，我会说明您可能失去哪些保障，以及为什么更换符合您的利益。
+- 我们保留建议记录，并定期检查流程是否得到执行。
 
-## {% include translate.html key='pages.disclosure.privacy_title' %}
+## 投诉和争议解决
 
-{% include translate.html key='pages.disclosure.privacy_info' %}
+如果您对我们的建议或服务不满意，请先告诉我们。我们有内部投诉流程，免费使用。
 
----
+1. 致电 021 128 0727，或发邮件到 amy.tao@cornerstonefs.co.nz，邮件主题请写"Complaint – 您的姓名"。
+2. 我会在 24 小时内确认收到您的投诉并做记录。
+3. 我会调查处理，争取在 7 个工作日内给您答复。如需更长时间，我会告诉您原因以及预计何时答复。
 
-## {% include translate.html key='pages.disclosure.complaints_title' %}
+如果我们无法解决您的投诉，或您对我们的答复不满意，可以联系我们加入的独立争议解决机构，您无需付费。
 
-{% include translate.html key='pages.disclosure.complaints_process' %}
+| | |
+|---|---|
+| 机构 | 保险与金融服务申诉专员（IFSO Scheme） |
+| 电话 | 0800 888 202 |
+| 邮箱 | info@ifso.nz |
+| 网站 | [www.ifso.nz](https://www.ifso.nz/) |
+| 邮寄地址 | PO Box 10-845, Wellington 6143 |
 
-{% include translate.html key='pages.disclosure.ombudsman_info' %}
+## 我们对您的责任
 
----
+Cornerstone Insurance Limited 以及代表它提供建议的我，都必须遵守《2013 年金融市场行为法》（Financial Markets Conduct Act 2013）规定的责任。我们必须：
 
-## {% include translate.html key='pages.disclosure.duties_title' %}
+- 把您的利益放在首位；
+- 谨慎、勤勉、专业地提供服务；
+- 达到《金融建议服务职业行为守则》规定的能力、知识和技能标准；以及
+- 达到该守则规定的职业道德、行为和客户服务标准。
 
-{% include translate.html key='pages.disclosure.duties_info' %}
+以上只是摘要，更多信息请见 FMA 网站 [www.fma.govt.nz](https://www.fma.govt.nz/)。
 
----
+## 您的隐私
 
-## {% include translate.html key='pages.disclosure.availability_title' %}
+我们收集您的个人信息，用于提供建议、安排和管理您的保险。经您同意，我们会把信息提供给您投保的保险公司。我们会安全地保存这些信息，并按照《2020 年隐私法》（Privacy Act 2020）处理。您随时可以要求查看或更正我们保存的您的信息。详情请见我们的[隐私政策](/privacy-policy/)。
 
-{% include translate.html key='pages.disclosure.availability_info' %}
+## 本声明的副本
+
+本声明同时登在我们的网站上，您也可以向我们索取纸质版。如果这些信息有对您重要的变化，我们会通知您。

@@ -1,188 +1,105 @@
 ---
 layout: page
-title: Privacy Policy
+title: 隐私政策
 lang: zh
 permalink: /privacy-policy/
+description: Cornerstone Insurance Limited 隐私政策：我们收集哪些个人信息、为什么收集、与谁分享，以及您如何依照《2020 年隐私法》查看或更正。
 ---
 
-**Effective Date: September 13, 2025**
+**自 2026 年 12 月 18 日起生效**
 
-## 1. Introduction
+*本页为英文版隐私政策的中文译本，供您参考；如两者有出入，以[英文版](/en/privacy-policy/)为准。*
 
-Your privacy is important to us. Cornerstone Insurance is committed to protecting your personal information and respecting your privacy rights. This Privacy Policy explains how we collect, use, store, and protect your personal information in accordance with the New Zealand Privacy Act 2020 and other applicable laws.
+本政策说明我们收集哪些个人信息、为什么收集、与谁分享，以及您如何查看或更正这些信息。它适用于我们的客户，以及所有向我们咨询的人。我们按照《2020 年隐私法》（Privacy Act 2020）处理个人信息。
 
-As a licensed Financial Service Provider (FSP), we are required to collect and process personal information to provide insurance services, assess risk, process applications, and manage claims. This policy outlines our practices regarding your personal information.
+## 1. 我们是谁
 
-## 2. Information We Collect
+本政策中的"我们"指 Cornerstone Insurance Limited（持牌金融建议提供商，FSPR 注册号 FSP1004360），以及代表它提供建议的理财顾问 Min (Amy) Tao。
 
-### 2.1 Personal Information
-We may collect the following types of personal information:
+| | |
+|---|---|
+| 地址 | 80B Forrest Hill Road, Forrest Hill, Auckland 0620 |
+| 电话 | 021 128 0727 |
+| 邮箱 | amy.tao@cornerstonefs.co.nz |
+| 网站 | www.cornerstonefs.co.nz |
 
-**Contact Information:**
-- Full name, address, phone numbers, email address
-- Date of birth, gender, occupation
-- Emergency contact details
+## 2. 隐私官
 
-**Financial Information:**
-- Income details, employment information
-- Bank account details for premium payments and claims
-- Credit history (where permitted by law)
-- Assets and liabilities information
+我们的隐私官是 Min (Amy) Tao。关于您个人信息的任何问题或要求，请通过上面的方式联系她。
 
-**Health and Medical Information:**
-- Medical history, current health conditions
-- Lifestyle information (smoking, drinking, exercise habits)
-- Medical examination results and reports
-- Mental health information where relevant to coverage
+## 3. 我们收集哪些信息
 
-**Insurance-Related Information:**
-- Previous insurance history and claims
-- Risk assessment information
-- Beneficiary details
-- Policy preferences and coverage needs
+我们只收集为您提供建议、管理您的保险所需要的信息。视您需要的建议而定，可能包括：
 
-### 2.2 How We Collect Information
-We collect information through:
-- Application forms and questionnaires
-- Phone conversations and meetings
-- Medical examinations and reports from healthcare providers
-- Third-party sources (with your consent)
-- Our website and digital platforms
-- Claims processing and investigations
+- **身份和联系方式：** 姓名、出生日期、性别、地址、电话和邮箱。
+- **您的基本情况：** 职业、收入、负债、家庭情况和已有的保险，用来判断您需要什么保障。
+- **健康和生活习惯：** 病史、目前的健康状况、是否吸烟以及日常活动，这些是保险公司审核投保申请所需要的。
+- **保单信息：** 保单号、保障内容、保费、缴费情况和理赔记录，这些是保单有效期间保险公司提供给我们的。
+- **其他人的信息：** 例如您的配偶、子女或受益人，前提是他们在保单上受保或被列名。
 
-## 3. How We Use Your Information
+## 4. 我们如何收集
 
-We use your personal information for the following purposes:
+大部分信息由您直接提供：见面、电话、邮件或通讯软件，以及您填写的表格。我们也可能通过以下途径收集信息：
 
-### 3.1 Insurance Services
-- Assessing your insurance needs and eligibility
-- Underwriting and risk assessment
-- Issuing and managing insurance policies
-- Processing premium payments
-- Handling claims and investigations
-- Providing ongoing customer service and support
+- 在您持有由我们安排或管理的保单期间，从保险公司获取，以便回答您的问题、在您情况变化时提供协助；
+- 经您同意，从其他人那里获取，例如您的会计师、雇主或之前的顾问；以及
+- 您通过我们的网站联系我们时。
 
-### 3.2 Legal and Regulatory Compliance
-- Meeting obligations under insurance and financial services legislation
-- Complying with anti-money laundering and counter-terrorism financing laws
-- Responding to regulatory inquiries and investigations
-- Maintaining required records and documentation
+如果您向我们提供他人的信息，即表示您确认对方已经同意，并且您已告知对方可以要求查看或更正这些信息。
 
-### 3.3 Business Operations
-- Improving our products and services
-- Conducting market research and analysis
-- Fraud prevention and detection
-- Risk management and actuarial analysis
+## 5. 我们为什么使用这些信息
 
-## 4. Information Sharing and Disclosure
+我们使用您的个人信息来：
 
-### 4.1 Third-Party Sharing
-We may share your personal information with:
+- 了解您的需求，推荐合适的保障；
+- 代您准备和提交投保申请；
+- 管理您的保单，包括办理变更、回顾保障和协助理赔；
+- 保存我们的建议记录和佣金记录；以及
+- 履行法律和监管义务。
 
-**Insurance Partners:**
-- Insurance companies and underwriters for policy placement
-- Reinsurers for risk management purposes
-- Other insurance intermediaries involved in your coverage
+我们也可能通过邮件、电话或短信联系您，邀请您回顾保障，或介绍可能适合您的其他保险。您随时可以要求我们停止联系。
 
-**Professional Service Providers:**
-- Medical professionals for health assessments
-- Legal advisors for claims and disputes
-- Actuaries and risk assessment specialists
-- IT service providers and data processors
+## 6. 替保险公司收集的信息
 
-**Regulatory and Legal Requirements:**
-- Financial Markets Authority (FMA) and other regulators
-- Courts and tribunals when legally required
-- Law enforcement agencies for fraud investigation
-- Government agencies as required by law
+您投保时，我们收集的很多信息（尤其是健康信息）是替保险公司收集的，供它审核您的申请。保险公司会按照它自己的隐私政策使用和分享这些信息，您可以在它的网站上找到。在我们领取某份保单续期佣金期间，保险公司会不时告诉我们这份保单的保费。
 
-### 4.2 Overseas Disclosure
-Some of our service providers and insurance partners may be located overseas, including in Australia, United Kingdom, and other countries with adequate privacy protections. We ensure appropriate safeguards are in place for international transfers.
+## 7. 我们与谁分享
 
-## 5. Data Security and Protection
+我们只在第 5 节所述目的需要时分享您的个人信息：
 
-We implement robust security measures to protect your personal information:
+- 您投保或持有保单的保险公司；
+- 协助我们运营业务的服务商，例如邮箱、文件存储、客户管理和电子签名服务。他们只能为了向我们提供服务而使用这些信息，并且必须保密；
+- 您让我们代为联系的人，例如您的会计师或代您办事的家人；以及
+- 法律要求或允许时：金融市场管理局（FMA）、隐私专员、我们加入的争议解决机构、合规审查方、法院及其他机构。
 
-- Secure data storage systems with encryption
-- Access controls and authentication procedures
-- Regular security audits and assessments
-- Staff training on privacy and data protection
-- Secure transmission of sensitive information
-- Business continuity and disaster recovery plans
+我们不会出售您的个人信息。
 
-## 6. Data Retention
+## 8. 我们把信息存在哪里
 
-We retain your personal information for as long as necessary to:
-- Fulfill the purposes for which it was collected
-- Meet our legal and regulatory obligations
-- Manage ongoing insurance relationships
-- Handle potential claims and disputes
+客户记录保存在我们的客户管理系统中，服务器位于澳大利亚悉尼。邮件和工作文件保存在 Google Workspace，其服务器分布在多个国家。这些服务商代我们保存信息，我们选择的服务商对信息的保护水平与新西兰法律相当。
 
-Generally, we retain:
-- Policy information for 7 years after policy termination
-- Claims information for 7 years after claim closure
-- Medical information as required by insurance regulations
-- Financial records as required by law
+如果您选择通过微信等通讯软件与我们联系，您发送的信息也会由该软件的服务商保存。
 
-## 7. Your Privacy Rights
+## 9. 我们如何保护信息
 
-Under the New Zealand Privacy Act 2020, you have the right to:
+只有 Cornerstone 内因工作需要的人员才能访问您的信息。我们的线上系统有密码和加密连接保护，工作用的电脑设有密码，我们也不保存纸质客户档案。
 
-### 7.1 Access and Correction
-- Request access to your personal information
-- Request correction of inaccurate or incomplete information
-- Receive information about how your data is being used
+如果发生可能对您造成严重伤害的隐私泄露，我们会尽快通知您和隐私专员。
 
-### 7.2 Other Rights
-- Request deletion of your information (subject to legal requirements)
-- Object to certain uses of your information
-- Request restriction of processing in certain circumstances
-- Lodge a complaint with the Privacy Commissioner
+## 10. 我们保存多久
 
-## 8. Cookies and Website Information
+在我们与您的服务关系结束后，我们会把您的信息至少保存七年，以履行记录保存义务，并处理可能出现的问题或投诉。之后，我们会安全地删除这些信息。
 
-Our website uses cookies and similar technologies to:
-- Improve website functionality and user experience
-- Analyze website traffic and usage patterns
-- Provide personalized content and services
-- Enable social media integration
+## 11. 查看和更正您的信息
 
-You can control cookie settings through your browser preferences.
+您可以要求查看我们保存的您的个人信息，如有错误，可以要求我们更正。请联系我们的隐私官。我们会在 20 个工作日内答复，并且不收取费用。如果我们不同意更正，您可以要求我们把您要求更正的内容作为说明附在记录上。
 
-## 9. Marketing and Communications
+您没有义务向我们提供任何个人信息。但如果没有这些信息，我们可能无法为您推荐合适的保障或安排投保。
 
-We may use your contact information to:
-- Send policy updates and important notices
-- Provide information about relevant insurance products
-- Conduct customer satisfaction surveys
-- Share educational content about insurance and financial planning
+## 12. 投诉
 
-You can opt out of marketing communications at any time by contacting us or using unsubscribe links in our communications.
+如果您对我们处理您个人信息的方式不满意，请先联系我们的隐私官。如果我们无法解决，您可以联系隐私专员办公室（Office of the Privacy Commissioner），网站 [www.privacy.org.nz](https://www.privacy.org.nz/)，电话 0800 803 909。
 
-## 10. Changes to This Policy
+## 13. 本政策的更新
 
-We may update this Privacy Policy from time to time to reflect changes in our practices, technology, or legal requirements. We will notify you of significant changes through our website or direct communication.
-
-## 11. Contact Information
-
-If you have questions about this Privacy Policy or wish to exercise your privacy rights, please contact us:
-
-**Cornerstone Insurance**
-- **Email:** amy.tao@cornerstonefs.co.nz
-- **Phone:** +64 211 280 727
-- **Address:** New Zealand
-
-For privacy complaints that cannot be resolved directly with us, you may contact the Office of the Privacy Commissioner:
-- **Website:** privacy.org.nz
-- **Phone:** 0800 803 909
-
-## 12. Complaints Process
-
-If you have concerns about how we handle your personal information:
-
-1. Contact us directly using the details above
-2. We will investigate your complaint within 20 working days
-3. If you're not satisfied with our response, you can contact the Privacy Commissioner
-4. You may also contact the Insurance & Financial Services Ombudsman for insurance-related privacy complaints
-
-This Privacy Policy demonstrates our commitment to protecting your personal information while providing you with excellent insurance services. We regularly review our practices to ensure we maintain the highest standards of privacy protection.
+我们可能不时更新本政策。最新版本始终登在我们的网站上；如有对您影响重大的变化，我们会通知您。
