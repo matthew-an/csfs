@@ -11,7 +11,7 @@ permalink: /about/
 {% if current_lang == "en" %}{% assign lp = "/en" %}{% else %}{% assign lp = "" %}{% endif %}
 
 {% if current_lang == "en" %}
-Cornerstone Insurance Limited is a licensed financial advice provider in Auckland (FSPR 1004360), operating under the licence held by NZ Financial Services Group Limited (FSP286965). We arrange personal insurance — life, health, trauma, income protection, total and permanent disablement and mortgage protection — for families across New Zealand, in English and Mandarin.
+Cornerstone Insurance Limited is a financial advice provider in Auckland (FSPR 1004360) and holds its own financial advice provider licence, issued by the Financial Markets Authority (FMA). We arrange personal insurance — life, health, trauma, income protection, total and permanent disablement and mortgage protection — for families across New Zealand, in English and Mandarin.
 
 We are appointed with five insurers: Partners Life, Chubb Life, AIA, Asteron Life and nib. That lets us put their wordings and premiums side by side for each client rather than fit everyone to one company's products. Our advisers are paid commission by the insurer that issues the policy; clients are not charged a separate fee for advice, applications, annual reviews or claims.
 
@@ -33,7 +33,7 @@ Licensed insurance advisers in New Zealand, NZBN 9429049123425 · FSP1004360. Th
 
 Based in Auckland, New Zealand, serving clients throughout the country by phone, video and e-signature. <a href="{{ lp }}/contact-us/">Contact details are here.</a>
 {% else %}
-Cornerstone Insurance Limited 是奥克兰的持牌金融建议机构（FSPR 编号 1004360），在 NZ Financial Services Group Limited 的牌照（FSP286965）下提供金融建议。我们为全新西兰的家庭配置人身保险——人寿、医疗、重疾、收入保障、全残和房贷保护——中英文双语服务。
+Cornerstone Insurance Limited 是奥克兰的金融建议提供商（FSPR 编号 1004360），持有由新西兰金融市场管理局（FMA）颁发的金融建议提供商牌照。我们为全新西兰的家庭配置人身保险——人寿、医疗、重疾、收入保障、全残和房贷保护——中英文双语服务。
 
 我们代理五家保险公司：Partners Life、Chubb Life、AIA、Asteron Life 和 nib。这样每个客户的方案都可以把五家的条款和保费横着比，而不是把所有人都套进一家的产品里。顾问的报酬来自出单那家保险公司的佣金；建议、投保、每年 review 和理赔，客户都不另外付费。
 
