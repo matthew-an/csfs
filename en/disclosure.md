@@ -6,8 +6,6 @@ permalink: /en/disclosure/
 description: Disclosure Statement for Cornerstone Insurance Limited, a licensed financial advice provider (FSP1004360) giving personal risk insurance advice in Auckland.
 ---
 
-**Effective from 18 December 2026**
-
 This statement tells you who we are, what advice we can give, how we are paid and what to do if you have a complaint, so you can decide whether to engage us before you receive advice.
 
 ## About us and our licence
@@ -112,3 +110,5 @@ We collect your personal information to give you advice and to arrange and look 
 ## Copies of this statement
 
 This statement is also on our website, and we can give you a printed copy on request. We will tell you if any of this information changes in a way that matters to you.
+
+<p style="font-size: 0.8em; color: #6b7785; margin-top: 2em;">Effective from 18 December 2026</p>

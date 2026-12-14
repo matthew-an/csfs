@@ -6,8 +6,6 @@ permalink: /en/privacy-policy/
 description: Privacy Policy for Cornerstone Insurance Limited. What personal information we collect, why, who we share it with, and how to see or correct it under the Privacy Act 2020.
 ---
 
-**Effective from 18 December 2026**
-
 This policy explains what personal information we collect, why we collect it, who we share it with and how you can see or correct it. It applies to our clients and to anyone who asks us for advice. We handle personal information in line with the Privacy Act 2020.
 
 ## 1. Who we are
@@ -101,3 +99,5 @@ If you are unhappy with how we have handled your personal information, please co
 ## 13. Changes to this policy
 
 We may update this policy from time to time. The current version is always on our website, and we will tell you if a change affects you in a significant way.
+
+<p style="font-size: 0.8em; color: #6b7785; margin-top: 2em;">Effective from 18 December 2026</p>

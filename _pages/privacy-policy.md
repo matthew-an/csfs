@@ -6,8 +6,6 @@ permalink: /privacy-policy/
 description: Cornerstone Insurance Limited 隐私政策：我们收集哪些个人信息、为什么收集、与谁分享，以及您如何依照《2020 年隐私法》查看或更正。
 ---
 
-**自 2026 年 12 月 18 日起生效**
-
 *本页为英文版隐私政策的中文译本，供您参考；如两者有出入，以[英文版](/en/privacy-policy/)为准。*
 
 本政策说明我们收集哪些个人信息、为什么收集、与谁分享，以及您如何查看或更正这些信息。它适用于我们的客户，以及所有向我们咨询的人。我们按照《2020 年隐私法》（Privacy Act 2020）处理个人信息。
@@ -103,3 +101,5 @@ description: Cornerstone Insurance Limited 隐私政策：我们收集哪些个�
 ## 13. 本政策的更新
 
 我们可能不时更新本政策。最新版本始终登在我们的网站上；如有对您影响重大的变化，我们会通知您。
+
+<p style="font-size: 0.8em; color: #6b7785; margin-top: 2em;">自 2026 年 12 月 18 日起生效</p>
