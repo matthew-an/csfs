@@ -111,4 +111,3 @@ We collect your personal information to give you advice and to arrange and look 
 
 This statement is also on our website, and we can give you a printed copy on request. We will tell you if any of this information changes in a way that matters to you.
 
-<p style="font-size: 0.8em; color: #6b7785; margin-top: 2em;">Effective from 18 December 2026</p>

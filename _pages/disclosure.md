@@ -113,4 +113,3 @@ Cornerstone Insurance Limited 以及代表它提供建议的我，都必须遵�
 
 本声明同时登在我们的网站上，您也可以向我们索取纸质版。如果这些信息有对您重要的变化，我们会通知您。
 
-<p style="font-size: 0.8em; color: #6b7785; margin-top: 2em;">自 2026 年 12 月 18 日起生效</p>

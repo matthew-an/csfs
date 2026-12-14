@@ -100,4 +100,3 @@ If you are unhappy with how we have handled your personal information, please co
 
 We may update this policy from time to time. The current version is always on our website, and we will tell you if a change affects you in a significant way.
 
-<p style="font-size: 0.8em; color: #6b7785; margin-top: 2em;">Effective from 18 December 2026</p>

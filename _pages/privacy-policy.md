@@ -102,4 +102,3 @@ description: Cornerstone Insurance Limited 隐私政策：我们收集哪些个�
 
 我们可能不时更新本政策。最新版本始终登在我们的网站上；如有对您影响重大的变化，我们会通知您。
 
-<p style="font-size: 0.8em; color: #6b7785; margin-top: 2em;">自 2026 年 12 月 18 日起生效</p>
