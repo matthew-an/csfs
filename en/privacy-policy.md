@@ -57,7 +57,7 @@ We may also contact you by email, phone or text about reviewing your cover, or a
 
 ## 6. Information we collect for insurers
 
-When you apply for cover, much of what we collect, especially health information, is collected for the insurer so that it can assess your application. The insurer will use and share that information under its own privacy policy, which you can find on its website. While we receive ongoing commission on a policy, the insurer will tell us its premium from time to time.
+When you apply for cover, much of what we collect, especially health information, is collected for the insurer so that it can assess your application. The insurer will use and share that information under its own privacy policy, which you can find on its website. While your policy is in force, the insurer will keep us informed about it, for example when your premium changes.
 
 ## 7. Who we share it with
 

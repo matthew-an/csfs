@@ -61,7 +61,7 @@ If a fee applies, I will tell you the amount and how it is worked out, and agree
 
 The insurer pays Cornerstone Insurance Limited a commission when you take out or increase a policy. This is our main source of income, and it creates a conflict of interest because the amount differs between insurers and products.
 
-Commission is usually paid in two parts: an upfront amount when your policy starts, and an ongoing amount each year while it stays in force. Both are worked out as a percentage of your premium. Upfront commission is generally between 100% and 230% of the first year's premium, and ongoing commission is generally between 5% and 7.5% of each later year's premium. The rates differ between insurers and types of cover.
+Commission is usually paid in two parts: an upfront amount when your policy starts, and an ongoing amount each year while it stays in force. Both are worked out as a percentage of your premium. Upfront commission is generally between 100% and 230% of the first year's premium, and ongoing commission is generally between 5% and 15% of each later year's premium. The rates differ between insurers and types of cover.
 
 Before you apply, I will tell you the actual commission we expect to receive for the policy I recommend.
 
