@@ -63,7 +63,7 @@ The insurer pays Cornerstone Insurance Limited a commission when you take out or
 
 Commission is usually paid in two parts: an upfront amount when your policy starts, and an ongoing amount each year while it stays in force. Both are worked out as a percentage of your premium. Upfront commission is generally between 100% and 230% of the first year's premium, and ongoing commission is generally between 5% and 15% of each later year's premium. The rates differ between insurers and types of cover.
 
-Before you apply, I will tell you the actual commission we expect to receive for the policy I recommend.
+When I recommend a policy, I will tell you the commission rate the insurer pays us for it.
 
 From time to time insurers may also offer us non-cash benefits, such as gifts, event tickets or training. We record these in a register and decline anything that could influence our advice.
 
